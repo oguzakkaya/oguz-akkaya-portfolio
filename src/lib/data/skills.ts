@@ -1,0 +1,312 @@
+import Assets from './assets';
+import type { Skill, SkillCategory } from '../types';
+import { omit, type StringWithAutoComplete } from '@riadh-adrani/utils';
+
+const defineSkillCategory = <S extends string>(data: SkillCategory<S>): SkillCategory<S> => data;
+
+const categories = [
+	defineSkillCategory({ name: 'Frontend Technologies', slug: 'frontend' }),
+	defineSkillCategory({ name: 'Backend Technologies', slug: 'backend' }),
+	defineSkillCategory({ name: 'Programming Languages', slug: 'pro-lang' }),
+	defineSkillCategory({ name: 'CMS & Digital Experience Platforms', slug: 'cms' }),
+	defineSkillCategory({ name: 'Databases', slug: 'database' }),
+	defineSkillCategory({ name: 'Cloud Technologies', slug: 'cloud' }),
+	defineSkillCategory({ name: 'Testing & QA', slug: 'testing' }),
+	defineSkillCategory({ name: 'DevOps & CI/CD', slug: 'devops' }),
+	defineSkillCategory({ name: 'Markup & Style', slug: 'markup-style' }),
+	defineSkillCategory({ name: 'Libraries & Frameworks', slug: 'library-framework' }),
+	defineSkillCategory({ name: 'Soft Skills', slug: 'soft-skills' })
+] as const;
+
+
+const defineSkill = <S extends string>(
+	skill: Omit<Skill<S>, 'category'> & {
+		category?: StringWithAutoComplete<(typeof categories)[number]['slug']>;
+	}
+): Skill<S> => {
+	const out: Skill<S> = omit(skill, 'category');
+
+	if (skill.category) {
+		out.category = categories.find((it) => it.slug === skill.category);
+	}
+
+	return out;
+};
+
+export const items = [
+	defineSkill({
+		slug: 'csharp',
+		color: 'cyan',
+		description:
+			'Expert in C# for developing robust, scalable, and high-performance applications. Proficient in .NET technologies, including ASP.NET Core, WPF, and Xamarin, to deliver cross-platform solutions.',
+		logo: Assets.Csharp,
+		name: 'C#',
+		category: 'backend'
+	}),
+	defineSkill({
+		slug: 'java',
+		color: 'blue',
+		description:
+			'Experienced in Java for building enterprise-level applications and scalable backend services. Skilled in Spring Boot, Hibernate, and JPA for developing robust and maintainable solutions.',
+		logo: Assets.Java,
+		name: 'Java',
+		category: 'backend'
+	}),
+	defineSkill({
+		slug: 'reactjs',
+		color: 'cyan',
+		description:
+			'Specialized in React.js, focusing on building dynamic, responsive, and scalable front-end applications. Expertise in component-based architecture, hooks, and state management solutions such as Redux and Context API.',
+		logo: Assets.ReactJs,
+		name: 'React.js',
+		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'nextjs',
+		color: 'green',
+		description:
+			'Experienced in Next.js for server-side rendering (SSR) and static site generation (SSG). Proven ability to develop high-performance, SEO-optimized web applications leveraging Next.js features like dynamic routing and API routes.',
+		logo: Assets.NextJs,
+		name: 'Next.js',
+		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'vuejs',
+		color: 'green',
+		description:
+			'Proficient in Vue.js, leveraging its simplicity and flexibility to build interactive and maintainable user interfaces. Skilled in Vuex for state management and Vue Router for seamless navigation.',
+		logo: Assets.VueJs,
+		name: 'Vue.js',
+		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'typescript',
+		color: 'blue',
+		description:
+			'Extensive experience with TypeScript, enhancing code quality and scalability in large projects. Expertise in integrating TypeScript into modern frontend and backend stacks for robust development.',
+		logo: Assets.TypeScript,
+		name: 'TypeScript',
+		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'sass',
+		color: 'pink',
+		description:
+			'Advanced skills in Sass/SCSS, enabling modular and reusable styles. Proficient in using features like mixins, variables, and nesting to enhance maintainability and consistency across projects.',
+		logo: Assets.Sass,
+		name: 'Sass',
+		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'nodejs',
+		color: 'green',
+		description:
+			'Proficient in Node.js for developing event-driven and non-blocking backend systems. Skilled in building RESTful APIs and working with Express.js for scalable server-side applications.',
+		logo: Assets.NodeJs,
+		name: 'Node.js',
+		category: 'backend'
+	}),
+	defineSkill({
+		slug: 'aspnetcore',
+		color: 'blue',
+		description:
+			'Extensive experience in ASP.NET Core for building secure, high-performance APIs and backend services. Expertise in microservices architecture and integration with frontend frameworks.',
+		logo: Assets.AspNetCore,
+		name: '.NET Core',
+		category: 'backend'
+	}),
+	defineSkill({
+		slug: 'springboot',
+		color: 'green',
+		description:
+			'Proficient in Spring Boot for developing robust microservices and enterprise-level applications. Skilled in implementing RESTful APIs, database integration, and dependency injection.',
+		logo: Assets.SpringBoot,
+		name: 'Spring Boot',
+		category: 'backend'
+	}),
+	defineSkill({
+		slug: 'crownpeak',
+		color: 'purple',
+		description:
+			'Extensive expertise in Crownpeak, delivering advanced CMS solutions and seamless content management workflows. Skilled in integrating Crownpeak with modern web technologies for optimized user experiences.',
+		logo: Assets.Crownpeak,
+		name: 'Crownpeak',
+		category: 'cms'
+	}),
+	defineSkill({
+		slug: 'contentful',
+		color: 'orange',
+		description:
+			'Experienced in Contentful, leveraging its headless CMS capabilities to deliver scalable, API-driven content solutions. Proven ability to integrate Contentful with modern frontend and backend stacks.',
+		logo: Assets.Contentful,
+		name: 'Contentful',
+		category: 'cms'
+	}),
+	defineSkill({
+		slug: 'optimizely',
+		color: 'purple',
+		description:
+			'Proficient in Optimizely, focusing on creating personalized digital experiences and managing complex content workflows. Skilled in integrating Optimizely with enterprise solutions to deliver impactful results.',
+		logo: Assets.Optimizely,
+		name: 'Optimizely',
+		category: 'cms'
+	}),
+	defineSkill({
+		slug: 'mssql',
+		color: 'blue',
+		description:
+			'Expert in Microsoft SQL Server for enterprise database management. Proficient in T-SQL, stored procedures, and optimizing database performance for large-scale applications.',
+		logo: Assets.MSSQL,
+		name: 'MS SQL Server',
+		category: 'database'
+	}),
+	defineSkill({
+		slug: 'oraclesql',
+		color: 'red',
+		description:
+			'Experienced in Oracle Database management and PL/SQL development. Skilled in designing and optimizing complex database solutions for enterprise-level applications.',
+		logo: Assets.Oracle,
+		name: 'Oracle Database',
+		category: 'database'
+	}),
+	defineSkill({
+		slug: 'postgresql',
+		color: 'blue',
+		description:
+			'Proficient in PostgreSQL for managing relational databases. Expertise in writing complex SQL queries, optimizing database performance, and implementing robust data models.',
+		logo: Assets.PostgreSQL,
+		name: 'PostgreSQL',
+		category: 'database'
+	}),
+	defineSkill({
+		slug: 'mongodb',
+		color: 'green',
+		description:
+			'Experienced in MongoDB for developing NoSQL solutions. Skilled in designing schema-less databases and implementing efficient data retrieval for high-performance applications.',
+		logo: Assets.MongoDB,
+		name: 'MongoDB',
+		category: 'database'
+	}),
+	defineSkill({
+		slug: 'redis',
+		color: 'red',
+		description:
+			'Proficient in Redis for caching and in-memory data storage. Skilled in improving application performance and scalability through optimized caching strategies.',
+		logo: Assets.Redis,
+		name: 'Redis',
+		category: 'database'
+	}),
+	defineSkill({
+		slug: 'aws',
+		color: 'orange',
+		description:
+			'Extensive experience with AWS for cloud-based solutions, including EC2, S3, and Lambda. Skilled in deploying scalable and secure applications using AWS services.',
+		logo: Assets.AWS,
+		name: 'AWS',
+		category: 'cloud'
+	}),
+	defineSkill({
+		slug: 'azure',
+		color: 'blue',
+		description:
+			'Proficient in Azure for building and managing cloud-based solutions. Experienced in utilizing Azure services like App Services, Azure Functions, and DevOps pipelines.',
+		logo: Assets.Azure,
+		name: 'Azure',
+		category: 'cloud'
+	}),
+	defineSkill({
+		slug: 'docker',
+		color: 'cyan',
+		description:
+			'Advanced knowledge of Docker for containerizing applications. Skilled in creating efficient development workflows and ensuring consistency across environments.',
+		logo: Assets.Docker,
+		name: 'Docker',
+		category: 'cloud'
+	}),
+	defineSkill({
+		slug: 'kubernetes',
+		color: 'blue',
+		description:
+			'Proficient in Kubernetes for container orchestration. Experienced in deploying, scaling, and managing distributed applications in production environments.',
+		logo: Assets.Kubernetes,
+		name: 'Kubernetes',
+		category: 'cloud'
+	}),
+	defineSkill({
+		slug: 'jest',
+		color: 'yellow',
+		description:
+			'Experienced in Jest for unit and integration testing of JavaScript applications. Skilled in writing robust test cases to ensure code reliability and quality.',
+		logo: Assets.Jest,
+		name: 'Jest',
+		category: 'testing'
+	}),
+	defineSkill({
+		slug: 'cypress',
+		color: 'green',
+		description:
+			'Proficient in Cypress for end-to-end testing of web applications. Experienced in automating complex user workflows to validate functionality and performance.',
+		logo: Assets.Cypress,
+		name: 'Cypress',
+		category: 'testing'
+	}),
+	defineSkill({
+		slug: 'github-actions',
+		color: 'black',
+		description:
+			'Advanced expertise in GitHub Actions for CI/CD workflows. Skilled in automating builds, tests, and deployments to ensure efficient and reliable delivery pipelines.',
+		logo: Assets.GitHubActions,
+		name: 'GitHub Actions',
+		category: 'devops'
+	}),
+	defineSkill({
+		slug: 'gitlab-ci-cd',
+		color: 'orange',
+		description:
+			'Proficient in GitLab CI/CD for managing continuous integration and deployment pipelines. Experienced in optimizing workflows to reduce deployment times and enhance collaboration.',
+		logo: Assets.GitLabCICD,
+		name: 'GitLab CI/CD',
+		category: 'devops'
+	})
+] as const;
+
+export const title = 'Skills';
+
+export const getSkills = (
+	...slugs: Array<StringWithAutoComplete<(typeof items)[number]['slug']>>
+): Array<Skill> => items.filter((it) => slugs.includes(it.slug));
+
+export const groupByCategory = (
+	query: string
+): Array<{ category: SkillCategory; items: Array<Skill> }> => {
+	const out: ReturnType<typeof groupByCategory> = [];
+
+	const others: Array<Skill> = [];
+
+	items.forEach((item) => {
+		if (query.trim() && !item.name.toLowerCase().includes(query.trim().toLowerCase())) return;
+
+		// push to others if item does not have a category
+		if (!item.category) {
+			others.push(item);
+			return;
+		}
+
+		// check if category exists
+		let category = out.find((it) => it.category.slug === item.category?.slug);
+
+		if (!category) {
+			category = { items: [], category: item.category };
+
+			out.push(category);
+		}
+
+		category.items.push(item);
+	});
+
+	if (others.length !== 0) {
+		out.push({ category: { name: 'Others', slug: 'others' }, items: others });
+	}
+
+	return out;
+};
