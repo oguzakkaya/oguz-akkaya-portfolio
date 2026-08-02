@@ -1,7 +1,9 @@
 import adapter from '@sveltejs/adapter-static';
 import { vitePreprocess } from '@sveltejs/kit/vite';
 
-const base = '/slick-portfolio-svelte';
+// Set BASE_PATH='' to build for a root-domain deployment (e.g. GoDaddy);
+// defaults to the GitHub Pages subpath.
+const base = process.env.BASE_PATH ?? '/slick-portfolio-svelte';
 
 /** @type {import('@sveltejs/kit').Config} */
 const config = {

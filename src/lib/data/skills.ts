@@ -125,6 +125,33 @@ export const items = [
 		category: 'backend'
 	}),
 	defineSkill({
+		slug: 'javascript',
+		color: 'yellow',
+		description:
+			'Strong command of modern JavaScript (ES6+) across the full stack, from interactive frontend experiences to Node.js backend services. Experienced in writing clean, maintainable, and performant code.',
+		logo: Assets.JavaScript,
+		name: 'JavaScript',
+		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'react-native',
+		color: 'cyan',
+		description:
+			'Experienced in React Native for building cross-platform mobile applications. Skilled in sharing logic between web and mobile codebases and integrating native device capabilities.',
+		logo: Assets.ReactJs,
+		name: 'React Native',
+		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'drupal',
+		color: 'blue',
+		description:
+			'Extensive experience delivering enterprise Drupal and Acquia Site Studio platforms, including a component library of ~125 reusable components supporting complex content and integration requirements for high-traffic client sites.',
+		logo: Assets.Drupal,
+		name: 'Drupal & Acquia',
+		category: 'cms'
+	}),
+	defineSkill({
 		slug: 'crownpeak',
 		color: 'purple',
 		description:
@@ -188,12 +215,30 @@ export const items = [
 		category: 'database'
 	}),
 	defineSkill({
+		slug: 'mysql',
+		color: 'orange',
+		description:
+			'Experienced in MySQL for relational data modeling, query optimization, and powering backend services across web and mobile platforms.',
+		logo: Assets.MySQL,
+		name: 'MySQL',
+		category: 'database'
+	}),
+	defineSkill({
 		slug: 'redis',
 		color: 'red',
 		description:
 			'Proficient in Redis for caching and in-memory data storage. Skilled in improving application performance and scalability through optimized caching strategies.',
 		logo: Assets.Redis,
 		name: 'Redis',
+		category: 'database'
+	}),
+	defineSkill({
+		slug: 'solr',
+		color: 'orange',
+		description:
+			'Experienced in Apache Solr for enterprise search implementations, including indexing strategies, faceted search, and relevance tuning on high-traffic content platforms.',
+		logo: Assets.Solr,
+		name: 'Apache Solr',
 		category: 'database'
 	}),
 	defineSkill({
@@ -249,6 +294,33 @@ export const items = [
 		logo: Assets.Cypress,
 		name: 'Cypress',
 		category: 'testing'
+	}),
+	defineSkill({
+		slug: 'playwright',
+		color: 'green',
+		description:
+			'Experienced in Playwright for reliable end-to-end and cross-browser test automation, integrating automated suites into CI/CD pipelines to protect release quality.',
+		logo: Assets.Playwright,
+		name: 'Playwright',
+		category: 'testing'
+	}),
+	defineSkill({
+		slug: 'k6',
+		color: 'purple',
+		description:
+			'Skilled in k6 for load and performance testing, validating scalability and response times of APIs and web platforms before production releases.',
+		logo: Assets.K6,
+		name: 'k6',
+		category: 'testing'
+	}),
+	defineSkill({
+		slug: 'azure-devops',
+		color: 'blue',
+		description:
+			'Extensive experience with Azure DevOps for backlog management, CI/CD pipelines, release governance, and delivery reporting. Built internal tooling on top of Azure DevOps data to improve capacity planning and delivery visibility.',
+		logo: Assets.AzureDevOps,
+		name: 'Azure DevOps',
+		category: 'devops'
 	}),
 	defineSkill({
 		slug: 'github-actions',

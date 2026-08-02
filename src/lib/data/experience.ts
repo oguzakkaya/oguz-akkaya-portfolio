@@ -4,100 +4,106 @@ import { ContractType, type Experience } from '../types';
 
 export const items: Array<Experience> = [
 	{
-		slug: 'development-tech-coordinator',
+		slug: 'software-development-team-lead',
 		company: 'NMQ Digital',
 		description:
-			"Led cross-functional global teams to deliver seamless CMS solutions, enabling optimized workflows and achieving a 30% reduction in deployment times. Directed strategic initiatives focusing on enhancing client satisfaction through tailored digital solutions.",
+			'Leading distributed full-stack engineering teams delivering enterprise web and digital experience solutions for US and European clients across .NET, Java, React/Vue, Drupal/Acquia, and Crownpeak ecosystems.\n\n- Own delivery planning, project estimation, resource allocation, technical direction, release readiness, risk escalation, and cross-functional coordination with product, QA, design, operations, and client stakeholders.\n- Coach developers through regular feedback, performance objectives, mentoring, code reviews, deployment knowledge transfer, and structured improvement plans.\n- Introduced repeatable release controls, deployment checklists, peer approvals, and incident follow-up practices to reduce production risk and dependency on individual team members.\n- Led internal engineering operations products including ChronoSync, Chronosight, and Chronoscope, integrating Azure DevOps and time/allocation data to improve delivery visibility, capacity planning, and operational decision-making.\n- Drive practical AI and automation adoption using GitHub Copilot, ChatGPT, n8n, and Power Automate, while translating technical findings into clear client-facing plans, root-cause analyses, and preventative actions.\n\n**Selected clients/projects:** JAMS, Crown Castle, Affinity Federal Credit Union, Broadridge, Zoetis, Lineage, OfficeHub',
 		contract: ContractType.FullTime,
-		type: 'Software Development',
+		type: 'Engineering Leadership',
 		location: 'Istanbul, Turkey',
-		period: { from: new Date(2024, 0, 1) },
-		skills: getSkills('cms', 'reactjs', 'typescript', 'java', 'csharp', 'devops'),
-		name: 'Development Technology Coordinator',
+		period: { from: new Date(2025, 1, 1) },
+		skills: getSkills('drupal', 'crownpeak', 'reactjs', 'vuejs', 'aspnetcore', 'java', 'azure-devops', 'aws'),
+		name: 'Software Development Team Lead',
 		color: 'purple',
 		links: [],
 		logo: Assets.NMQ,
-		shortDescription: 'Spearheaded global teams to implement advanced CMS solutions, achieving measurable results in efficiency and client satisfaction.'
+		shortDescription:
+			'Leading distributed full-stack teams delivering enterprise web and DXP solutions, owning delivery planning, release governance, mentoring, and client communication.'
+	},
+	{
+		slug: 'principal-software-developer',
+		company: 'NMQ Digital',
+		description:
+			'Led delivery of scalable CMS and full-stack solutions, aligning frontend and backend teams and improving deployment efficiency by up to 30% through workflow and release-process optimization.\n\n- Architected and implemented reusable components, API integrations, enterprise search, secure forms, analytics, and cloud-based services across high-traffic client platforms.\n- Contributed to the delivery and evolution of a Drupal/Acquia platform with approximately 125 reusable components, supporting complex content and integration requirements.\n- Provided technical estimates, solution recommendations, code reviews, and production support while collaborating directly with global client and partner teams.\n\n**Selected clients/projects:** JAMS, Broadridge, Shimano, Crown Castle, Zoetis, Affinity Federal Credit Union',
+		contract: ContractType.FullTime,
+		type: 'Software Development',
+		location: 'Istanbul, Turkey',
+		period: { from: new Date(2024, 0, 1), to: new Date(2025, 0, 31) },
+		skills: getSkills('drupal', 'solr', 'reactjs', 'typescript', 'aspnetcore', 'aws', 'azure-devops'),
+		name: 'Principal Software Developer',
+		color: 'blue',
+		links: [],
+		logo: Assets.NMQ,
+		shortDescription:
+			'Led delivery of scalable CMS and full-stack solutions, improving deployment efficiency by up to 30% and evolving a Drupal/Acquia platform with ~125 reusable components.'
+	},
+	{
+		slug: 'expert-software-developer',
+		company: 'NMQ Digital',
+		description:
+			'Designed and developed scalable web applications using Next.js, Vue.js, .NET, and API-driven architectures for international clients.\n\n- Led architecture and implementation of advanced features, collaborating with cross-functional teams to improve user experience, maintainability, and client satisfaction.\n- Completed an international assignment in Portland, Oregon, working directly with US stakeholders and delivery teams.\n- Supported CI/CD, CMS integrations, technical discovery, estimation, and production troubleshooting across multiple concurrent projects.\n\n**Selected clients/projects:** JAMS, Shimano, Crown Castle, Zoetis, Affinity Federal Credit Union',
+		contract: ContractType.FullTime,
+		type: 'Software Development',
+		location: 'Istanbul, Turkey / Portland, Oregon, USA',
+		period: { from: new Date(2021, 2, 1), to: new Date(2023, 11, 31) },
+		skills: getSkills('nextjs', 'vuejs', 'aspnetcore', 'typescript', 'crownpeak', 'contentful'),
+		name: 'Expert Software Developer',
+		color: 'cyan',
+		links: [],
+		logo: Assets.NMQ,
+		shortDescription:
+			'Built scalable web applications with Next.js, Vue.js, and .NET for international clients, including an on-site assignment in Portland, Oregon.'
 	},
 	{
 		slug: 'senior-software-developer',
 		company: 'NMQ Digital',
 		description:
-			"Designed and developed scalable web applications using cutting-edge technologies. Enhanced user engagement and system efficiency through innovative solutions and collaborative development processes.",
+			'Delivered CMS integration solutions using .NET and React, improving platform adaptability, performance, and consistency across complex digital environments.\n\n- Developed reusable frontend and backend capabilities, integrated third-party services, and supported technical decisions across client implementations.\n- Worked closely with product, design, QA, and client teams to translate business requirements into maintainable technical solutions.\n\n**Selected clients/projects:** Crown Castle, Affinity Federal Credit Union',
 		contract: ContractType.FullTime,
 		type: 'Software Development',
 		location: 'Istanbul, Turkey',
-		period: { from: new Date(2021, 2, 1), to: new Date(2024, 0, 1) },
-		skills: getSkills('reactjs', 'nextjs', 'vuejs', 'typescript', 'nodejs', 'aspnetcore'),
+		period: { from: new Date(2019, 7, 1), to: new Date(2021, 2, 1) },
+		skills: getSkills('aspnetcore', 'reactjs', 'csharp', 'mssql', 'crownpeak'),
 		name: 'Senior Software Developer',
-		color: 'blue',
+		color: 'green',
 		links: [],
 		logo: Assets.NMQ,
-		shortDescription: 'Delivered innovative web applications, improving engagement and system performance through state-of-the-art technologies.'
+		shortDescription:
+			'Delivered CMS integration solutions with .NET and React, improving platform adaptability, performance, and consistency across complex digital environments.'
 	},
 	{
-		slug: 'expert-software-developer',
-		company: 'NMQ Digital (Portland, USA)',
+		slug: 'junior-software-developer-bilin',
+		company: 'Bilin Software',
 		description:
-			"Specialized in CMS integration projects for high-profile clients. Improved digital experiences by streamlining content workflows and enhancing system adaptability and performance.",
-		contract: ContractType.Contract,
-		type: 'Software Development',
-		location: 'Portland, Oregon, USA',
-		period: { from: new Date(2022, 3, 1), to: new Date(2022, 6, 31) },
-		skills: getSkills('cms', 'reactjs', 'typescript', 'nodejs'),
-		name: 'Expert Software Developer',
-		color: 'cyan',
-		links: [],
-		logo: Assets.NMQ,
-		shortDescription: 'Enhanced digital transformation efforts by leading CMS integrations for high-profile enterprises.'
-	},
-	{
-		slug: 'software-development-assistant-specialist',
-		company: 'Bilin Yazilim',
-		description:
-			"Contributed to both frontend and backend development, optimizing performance and delivering data-driven insights. Successfully enhanced system reliability and efficiency through strategic development approaches.",
+			'Developed and maintained frontend solutions using HTML5, JavaScript, jQuery, and AngularJS, and backend functionality using ASP.NET and T-SQL.\n\n- Improved query response time by 15% through database and application performance optimization.\n- Created operational and stakeholder reports using Microsoft RDLC.',
 		contract: ContractType.FullTime,
 		type: 'Software Development',
 		location: 'Istanbul, Turkey',
 		period: { from: new Date(2018, 1, 1), to: new Date(2019, 7, 31) },
-		skills: getSkills('css', 'html', 'javascript', 'aspnetcore', 'sql'),
-		name: 'Software Development Assistant Specialist',
-		color: 'green',
-		links: [],
-		logo: Assets.Bilin,
-		shortDescription: 'Played a pivotal role in enhancing system reliability and performance through efficient development strategies.'
-	},
-	{
-		slug: 'software-developer',
-		company: 'Fewer',
-		description:
-			"Developed a location-based social sharing platform, improving backend reliability and enhancing user interaction. Played a key role in ensuring seamless integration and functionality of the system.",
-		contract: ContractType.FullTime,
-		type: 'Software Development',
-		location: 'Duzce, Turkey',
-		period: { from: new Date(2017, 3, 1), to: new Date(2018, 0, 31) },
-		skills: getSkills('springboot', 'java', 'react-native', 'mysql'),
-		name: 'Software Developer',
+		skills: getSkills('javascript', 'aspnetcore', 'mssql', 'csharp'),
+		name: 'Junior Software Developer',
 		color: 'orange',
 		links: [],
-		logo: Assets.Fewer,
-		shortDescription: 'Significantly improved system functionality and user interaction through innovative backend and integration solutions.'
+		logo: Assets.Bilin,
+		shortDescription:
+			'Built frontend solutions with HTML5, JavaScript, and AngularJS and backend functionality with ASP.NET and T-SQL, improving query response time by 15%.'
 	},
 	{
-		slug: 'software-intern',
-		company: 'TEİAŞ',
+		slug: 'junior-software-developer-fewwer',
+		company: 'Fewwer Internet Services',
 		description:
-			"Assisted in developing prototypes and contributed to system architecture for an information system project. Gained valuable experience in system design and implementation.",
-		contract: ContractType.Internship,
+			'Developed a location-based social sharing platform using Java, Spring Framework, JSON, MySQL, and React Native.\n\n- Built backend services and collaborated on mobile application development, improving reliability and user interaction.',
+		contract: ContractType.FullTime,
 		type: 'Software Development',
-		location: 'Istanbul, Turkey',
-		period: { from: new Date(2016, 7, 1), to: new Date(2016, 8, 31) },
-		skills: getSkills('csharp', 'tsql', 'html', 'css'),
-		name: 'Software Intern',
+		location: 'Duzce Teknopark, Turkey',
+		period: { from: new Date(2017, 3, 1), to: new Date(2018, 1, 1) },
+		skills: getSkills('java', 'springboot', 'mysql', 'react-native'),
+		name: 'Junior Software Developer',
 		color: 'yellow',
 		links: [],
-		logo: Assets.Teias,
-		shortDescription: 'Gained hands-on experience in system prototyping and architecture during a comprehensive internship.'
+		logo: Assets.Fewer,
+		shortDescription:
+			'Developed a location-based social sharing platform using Java, Spring, MySQL, and React Native, improving reliability and user interaction.'
 	}
 ];
 

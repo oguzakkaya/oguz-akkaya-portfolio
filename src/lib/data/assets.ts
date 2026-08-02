@@ -87,6 +87,12 @@ const Assets = {
 	Optimizely: a('optimizely.svg'),
 	Sitecore: a('sitecore.svg'),
 	Azure: a('azure.svg'),
+	AzureDevOps: a('azuredevops.svg'),
+	Drupal: a('drupal.svg'),
+	MySQL: a('mysql.svg'),
+	Playwright: a('playwright.svg'),
+	K6: a('k6.svg'),
+	Solr: a('solr.svg'),
 	Cypress: a('cypress.svg'),
 	GitHubActions: a('github-actions.svg'),
 	GitLabCICD: a('gitlab-ci.svg')

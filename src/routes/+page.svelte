@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '$app/paths';
 	import Carrousel from '$lib/components/Carrousel/Carrousel.svelte';
 	import Icon from '$lib/components/Icon/Icon.svelte';
 	import MainTitle from '$lib/components/MainTitle/MainTitle.svelte';
@@ -25,7 +26,7 @@
 >
 	<div class="md:flex-1 gap-10px text-center md:text-left">
 		<img 
-			src="/profile-photo.jpeg" 
+			src="{base}/profile-photo.jpeg" 
 			alt="Profile Photo" 
 			class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-[var(--accent-text)] shadow-lg"
 		/>

@@ -8,7 +8,7 @@ export const name = 'Oguz';
 export const lastName = 'Akkaya';
 
 export const description =
-	'Full Stack Developer and Technology Coordinator with expertise in scalable web applications, cross-functional team leadership, and simplifying complex challenges to deliver impactful, user-centered digital solutions.';
+	'Software Development Team Lead and Full Stack Software Engineer with 9+ years of experience delivering enterprise web applications, CMS/DXP platforms, cloud integrations, and engineering automation for international clients. Experienced in leading distributed teams, technical delivery, mentoring, and client communication, with a strong hands-on background in .NET, Java, JavaScript/TypeScript, modern frontend frameworks, AWS, and Azure DevOps.';
 
 export const links: Array<{ platform: Platform; link: string }> = [
 	{
@@ -21,8 +21,8 @@ export const links: Array<{ platform: Platform; link: string }> = [
 	},
 	{
 		platform: Platform.Email,
-		link: 'info@oguzakkaya.com'
+		link: 'oguzakkaya@yahoo.com'
 	}
 ];
 
-export const skills = getSkills('csharp', 'java', 'aspnetcore', 'springboot', 'reactjs', 'vuejs', 'ts', 'sass', 'mssql', 'oraclesql', 'postgresql', 'mongodb', 'redis', 'aws', 'azure', 'docker', 'kubernetes');
+export const skills = getSkills('csharp', 'java', 'javascript', 'typescript', 'aspnetcore', 'springboot', 'reactjs', 'vuejs', 'nextjs', 'drupal', 'crownpeak', 'mssql', 'mysql', 'postgresql', 'mongodb', 'redis', 'solr', 'aws', 'azure', 'azure-devops', 'docker', 'kubernetes', 'playwright', 'k6');
