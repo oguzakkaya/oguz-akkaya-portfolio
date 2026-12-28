@@ -26,7 +26,10 @@ const config = {
 			'@utils': './src/lib/utils'
 		},
 		paths: {
-			base: process.env.NODE_ENV === 'production' ? base : ''
+			base: process.env.NODE_ENV === 'production' ? base : '',
+			// Apache redirects /experience to /experience/, which breaks relative asset URLs,
+			// so root-domain builds use root-absolute paths instead.
+			relative: base !== ''
 		},
 		prerender: {
 			handleHttpError: 'ignore',

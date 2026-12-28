@@ -4,21 +4,38 @@ import { ContractType, type Experience } from '../types';
 
 export const items: Array<Experience> = [
 	{
-		slug: 'software-development-team-lead',
+		slug: 'global-head-of-development',
 		company: 'NMQ Digital',
 		description:
-			'Leading distributed full-stack engineering teams delivering enterprise web and digital experience solutions for US and European clients across .NET, Java, React/Vue, Drupal/Acquia, and Crownpeak ecosystems.\n\n- Own delivery planning, project estimation, resource allocation, technical direction, release readiness, risk escalation, and cross-functional coordination with product, QA, design, operations, and client stakeholders.\n- Coach developers through regular feedback, performance objectives, mentoring, code reviews, deployment knowledge transfer, and structured improvement plans.\n- Introduced repeatable release controls, deployment checklists, peer approvals, and incident follow-up practices to reduce production risk and dependency on individual team members.\n- Led internal engineering operations products including ChronoSync, Chronosight, and Chronoscope, integrating Azure DevOps and time/allocation data to improve delivery visibility, capacity planning, and operational decision-making.\n- Drive practical AI and automation adoption using GitHub Copilot, ChatGPT, n8n, and Power Automate, while translating technical findings into clear client-facing plans, root-cause analyses, and preventative actions.\n\n**Selected clients/projects:** JAMS, Crown Castle, Affinity Federal Credit Union, Broadridge, Zoetis, Lineage, OfficeHub',
+			'Heading software development globally at NMQ Digital, with responsibility for the engineering teams delivering enterprise web and digital experience solutions for US and European clients.\n\n- Set technical direction and engineering standards across .NET, Java, React/Vue, Drupal/Acquia, and Crownpeak projects.\n- Oversee delivery planning, capacity, and release governance across development teams, working with product, QA, design, operations, and client stakeholders.\n- Support the growth of team leads and developers through mentoring, feedback, and clear performance objectives.\n- Guide the adoption of AI and automation in day-to-day engineering work.',
 		contract: ContractType.FullTime,
 		type: 'Engineering Leadership',
 		location: 'Istanbul, Turkey',
-		period: { from: new Date(2025, 1, 1) },
+		period: { from: new Date(2026, 11, 11) },
+		skills: getSkills('drupal', 'crownpeak', 'reactjs', 'vuejs', 'aspnetcore', 'java', 'azure-devops', 'aws'),
+		name: 'Global Head of Development',
+		color: 'red',
+		links: [],
+		logo: Assets.NMQ,
+		shortDescription:
+			'Heading software development globally at NMQ Digital, overseeing technical direction, engineering standards, delivery, and the growth of development teams.'
+	},
+	{
+		slug: 'software-development-team-lead',
+		company: 'NMQ Digital',
+		description:
+			'Led distributed full-stack engineering teams delivering enterprise web and digital experience solutions for US and European clients across .NET, Java, React/Vue, Drupal/Acquia, and Crownpeak ecosystems.\n\n- Owned delivery planning, project estimation, resource allocation, technical direction, release readiness, risk escalation, and cross-functional coordination with product, QA, design, operations, and client stakeholders.\n- Coached developers through regular feedback, performance objectives, mentoring, code reviews, deployment knowledge transfer, and structured improvement plans.\n- Introduced repeatable release controls, deployment checklists, peer approvals, and incident follow-up practices to reduce production risk and dependency on individual team members.\n- Led internal engineering operations products including ChronoSync, Chronosight, and Chronoscope, integrating Azure DevOps and time/allocation data to improve delivery visibility, capacity planning, and operational decision-making.\n- Drove practical AI and automation adoption using GitHub Copilot, ChatGPT, n8n, and Power Automate, while translating technical findings into clear client-facing plans, root-cause analyses, and preventative actions.\n\n**Selected clients/projects:** JAMS, Crown Castle, Affinity Federal Credit Union, Broadridge, Zoetis, Lineage, OfficeHub',
+		contract: ContractType.FullTime,
+		type: 'Engineering Leadership',
+		location: 'Istanbul, Turkey',
+		period: { from: new Date(2025, 1, 1), to: new Date(2026, 11, 10) },
 		skills: getSkills('drupal', 'crownpeak', 'reactjs', 'vuejs', 'aspnetcore', 'java', 'azure-devops', 'aws'),
 		name: 'Software Development Team Lead',
 		color: 'purple',
 		links: [],
 		logo: Assets.NMQ,
 		shortDescription:
-			'Leading distributed full-stack teams delivering enterprise web and DXP solutions, owning delivery planning, release governance, mentoring, and client communication.'
+			'Led distributed full-stack teams delivering enterprise web and DXP solutions, owning delivery planning, release governance, mentoring, and client communication.'
 	},
 	{
 		slug: 'principal-software-developer',
