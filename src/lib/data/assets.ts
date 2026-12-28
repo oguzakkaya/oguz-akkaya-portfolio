@@ -95,7 +95,17 @@ const Assets = {
 	Solr: a('solr.svg'),
 	Cypress: a('cypress.svg'),
 	GitHubActions: a('github-actions.svg'),
-	GitLabCICD: a('gitlab-ci.svg')
+	GitLabCICD: a('gitlab-ci.svg'),
+	TeamLeadership: a('team-leadership.svg'),
+	DeliveryPlanning: a('delivery-planning.svg'),
+	ReleaseGovernance: a('release-governance.svg'),
+	StakeholderManagement: a('stakeholder-management.svg'),
+	Php: a('php.svg'),
+	GitHubCopilot: a('github-copilot.svg'),
+	ChatGPT: a('chatgpt.svg'),
+	ClaudeCode: a('claude-code.svg'),
+	N8n: a('n8n.svg'),
+	PowerAutomate: a('power-automate.svg')
 };
 
 export default Assets;

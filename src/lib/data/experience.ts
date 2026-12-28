@@ -12,7 +12,14 @@ export const items: Array<Experience> = [
 		type: 'Engineering Leadership',
 		location: 'Istanbul, Turkey',
 		period: { from: new Date(2026, 11, 11) },
-		skills: getSkills('drupal', 'crownpeak', 'reactjs', 'vuejs', 'aspnetcore', 'java', 'azure-devops', 'aws'),
+		skills: getSkills(
+			'team-leadership',
+			'delivery-planning',
+			'release-governance',
+			'stakeholder-management',
+			'azure-devops',
+			'aws'
+		),
 		name: 'Global Head of Development',
 		color: 'red',
 		links: [],

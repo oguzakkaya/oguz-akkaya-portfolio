@@ -5,6 +5,7 @@ import { omit, type StringWithAutoComplete } from '@riadh-adrani/utils';
 const defineSkillCategory = <S extends string>(data: SkillCategory<S>): SkillCategory<S> => data;
 
 const categories = [
+	defineSkillCategory({ name: 'Engineering Leadership', slug: 'leadership' }),
 	defineSkillCategory({ name: 'Frontend Technologies', slug: 'frontend' }),
 	defineSkillCategory({ name: 'Backend Technologies', slug: 'backend' }),
 	defineSkillCategory({ name: 'Programming Languages', slug: 'pro-lang' }),
@@ -15,7 +16,7 @@ const categories = [
 	defineSkillCategory({ name: 'DevOps & CI/CD', slug: 'devops' }),
 	defineSkillCategory({ name: 'Markup & Style', slug: 'markup-style' }),
 	defineSkillCategory({ name: 'Libraries & Frameworks', slug: 'library-framework' }),
-	defineSkillCategory({ name: 'Soft Skills', slug: 'soft-skills' })
+	defineSkillCategory({ name: 'AI & Automation', slug: 'ai-automation' })
 ] as const;
 
 
@@ -34,6 +35,42 @@ const defineSkill = <S extends string>(
 };
 
 export const items = [
+	defineSkill({
+		slug: 'team-leadership',
+		color: 'teal',
+		description:
+			'Leading distributed development teams through mentoring, regular feedback, performance objectives, code reviews, and structured improvement plans.',
+		logo: Assets.TeamLeadership,
+		name: 'Team Leadership & Mentoring',
+		category: 'leadership'
+	}),
+	defineSkill({
+		slug: 'delivery-planning',
+		color: 'teal',
+		description:
+			'Planning delivery across concurrent client projects, covering estimation, resource allocation, capacity planning, and risk escalation, supported by Azure DevOps and time/allocation data.',
+		logo: Assets.DeliveryPlanning,
+		name: 'Delivery & Capacity Planning',
+		category: 'leadership'
+	}),
+	defineSkill({
+		slug: 'release-governance',
+		color: 'teal',
+		description:
+			'Establishing repeatable release controls, deployment checklists, peer approvals, and incident follow-up practices that reduce production risk and dependency on individual team members.',
+		logo: Assets.ReleaseGovernance,
+		name: 'Release Governance',
+		category: 'leadership'
+	}),
+	defineSkill({
+		slug: 'stakeholder-management',
+		color: 'teal',
+		description:
+			'Working directly with US and European clients and with product, QA, design, and operations teams, translating technical findings into clear plans, root-cause analyses, and preventative actions.',
+		logo: Assets.StakeholderManagement,
+		name: 'Client & Stakeholder Management',
+		category: 'leadership'
+	}),
 	defineSkill({
 		slug: 'csharp',
 		color: 'cyan',
@@ -96,6 +133,15 @@ export const items = [
 		logo: Assets.Sass,
 		name: 'Sass',
 		category: 'frontend'
+	}),
+	defineSkill({
+		slug: 'php',
+		color: 'blue',
+		description:
+			'Working with PHP 8 on Symfony and API Platform based REST APIs and on enterprise Drupal platforms.',
+		logo: Assets.Php,
+		name: 'PHP',
+		category: 'backend'
 	}),
 	defineSkill({
 		slug: 'nodejs',
@@ -339,6 +385,51 @@ export const items = [
 		logo: Assets.GitLabCICD,
 		name: 'GitLab CI/CD',
 		category: 'devops'
+	}),
+	defineSkill({
+		slug: 'github-copilot',
+		color: 'purple',
+		description:
+			'Using GitHub Copilot in day-to-day development and driving its practical adoption across development teams.',
+		logo: Assets.GitHubCopilot,
+		name: 'GitHub Copilot',
+		category: 'ai-automation'
+	}),
+	defineSkill({
+		slug: 'chatgpt',
+		color: 'green',
+		description:
+			'Using ChatGPT to support technical research, analysis, and documentation, and driving its practical adoption across development teams.',
+		logo: Assets.ChatGPT,
+		name: 'ChatGPT',
+		category: 'ai-automation'
+	}),
+	defineSkill({
+		slug: 'claude-code',
+		color: 'orange',
+		description:
+			'Using Claude Code for agentic software development, including code changes, investigation, and automation of routine engineering work.',
+		logo: Assets.ClaudeCode,
+		name: 'Claude Code',
+		category: 'ai-automation'
+	}),
+	defineSkill({
+		slug: 'n8n',
+		color: 'red',
+		description:
+			'Using n8n to automate workflows and connect engineering and operations tools.',
+		logo: Assets.N8n,
+		name: 'n8n',
+		category: 'ai-automation'
+	}),
+	defineSkill({
+		slug: 'power-automate',
+		color: 'blue',
+		description:
+			'Using Microsoft Power Automate to automate business and delivery processes.',
+		logo: Assets.PowerAutomate,
+		name: 'Power Automate',
+		category: 'ai-automation'
 	})
 ] as const;
 
