@@ -7,6 +7,7 @@
 	import { base } from '$app/paths';
 
 	export let title = 'Title';
+	export let description: string | undefined = undefined;
 	export let search = '';
     let searchInput: Input;
 
@@ -48,7 +49,7 @@
 	});
 </script>
 
-<CommonPage {title}>
+<CommonPage {title} {description}>
 	<div class="w-100% row">
 		<Input bind:this={searchInput} bind:value={search} placeholder={'Search...'} />
 	</div>

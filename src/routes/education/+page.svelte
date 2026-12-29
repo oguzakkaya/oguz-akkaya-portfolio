@@ -30,7 +30,10 @@
 	};
 </script>
 
-<SearchPage {title} {search} on:search={onSearch}>
+<SearchPage
+	{title}
+	description="Oguz Akkaya's education: B.Sc. in Computer Engineering at Duzce University and an Erasmus+ exchange at the University of Jaén."
+	{search} on:search={onSearch}>
 	<div class="col items-center relative mt-10 flex-1">
 		{#if result.length === 0}
 			<div class="p-5 col-center gap-3 m-y-auto text-[var(--accent-text)] flex-1">

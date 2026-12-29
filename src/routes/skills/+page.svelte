@@ -16,7 +16,10 @@
 	};
 </script>
 
-<SearchPage {title} on:search={onSearch}>
+<SearchPage
+	{title}
+	description="Skills of Oguz Akkaya: engineering leadership, .NET, Java, PHP, React and Vue, Drupal and Crownpeak, AWS and Azure, testing, DevOps, and AI tools."
+	on:search={onSearch}>
 	{#if result.length === 0}
 		<div class="p-5 col-center gap-3 m-y-auto text-[var(--accent-text)] flex-1">
 			<UIcon icon="i-carbon-cube" classes="text-3.5em" />

@@ -3,10 +3,10 @@
 	import Carrousel from '$lib/components/Carrousel/Carrousel.svelte';
 	import Icon from '$lib/components/Icon/Icon.svelte';
 	import MainTitle from '$lib/components/MainTitle/MainTitle.svelte';
-	import { titleSuffix } from '@data/app';
-	import { links, description, lastName, name, title, skills } from '@data/home';
+	import Seo from '$lib/components/Seo.svelte';
+	import { homeTitle } from '@data/app';
+	import { links, description, lastName, name, skills } from '@data/home';
 	import { items as skillsItems } from '@data/skills';
-	import { useTitle } from '$lib/utils/helpers';
 	import { isBlank } from '@riadh-adrani/utils';
 	import { getPlatfromIcon } from '$lib/utils';
 
@@ -18,9 +18,7 @@
 	};
 </script>
 
-<svelte:head>
-	<title>{useTitle(title, titleSuffix)}</title>
-</svelte:head>
+<Seo title={homeTitle} />
 <div
 	class="col self-center flex-1 md:flex-row md:self-stretch justify-center lg:justify-between lg:gap-8 items-center p-y-0px p-x-10px"
 >

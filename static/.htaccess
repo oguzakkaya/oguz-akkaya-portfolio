@@ -2,6 +2,12 @@ Options -MultiViews
 RewriteEngine On
 RewriteBase /
 
+# Serve the site from a single host: www -> non-www
+# (.well-known is left alone for certificate validation)
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteCond %{HTTP_HOST} ^www\.oguzakkaya\.com$ [NC]
+RewriteRule !^\.well-known/ https://oguzakkaya.com%{REQUEST_URI} [R=301,L]
+
 # Serve the .html counterpart for extensionless URLs
 # (even if a directory with the same name exists, e.g. /experience -> experience.html)
 RewriteCond %{REQUEST_FILENAME} !-f
