@@ -144,6 +144,15 @@ export const items = [
 		category: 'backend'
 	}),
 	defineSkill({
+		slug: 'python',
+		color: 'blue',
+		description:
+			'Working with Python and Flask on web tools that combine data from several APIs, deployed in Docker on AWS.',
+		logo: Assets.Python,
+		name: 'Python',
+		category: 'backend'
+	}),
+	defineSkill({
 		slug: 'nodejs',
 		color: 'green',
 		description:
