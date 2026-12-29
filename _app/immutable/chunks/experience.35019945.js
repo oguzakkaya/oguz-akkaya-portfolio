@@ -1,4 +1,4 @@
-import{A as e}from"./UIcon.83f38472.js";import{g as n}from"./skills.067cd7f0.js";import{C as t}from"./types.1ebf2f37.js";const r=[{slug:"global-head-of-development",company:"NMQ Digital",description:`Heading software development globally at NMQ Digital, with responsibility for the engineering teams delivering enterprise web and digital experience solutions for US and European clients.
+import{A as e}from"./UIcon.9954aef3.js";import{g as n}from"./skills.349c1d15.js";import{C as t}from"./types.1ebf2f37.js";const r=[{slug:"global-head-of-development",company:"NMQ Digital",description:`Heading software development globally at NMQ Digital, with responsibility for the engineering teams delivering enterprise web and digital experience solutions for US and European clients.
 
 - Set technical direction and engineering standards across .NET, Java, React/Vue, Drupal/Acquia, and Crownpeak projects.
 - Oversee delivery planning, capacity, and release governance across development teams, working with product, QA, design, operations, and client stakeholders.
